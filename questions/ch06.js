@@ -522,7 +522,7 @@ var CH06_QUESTIONS = [
     "topic": "Homolytic vs Heterolytic Cleavage",
     "difficulty_level": "Hard",
     "question_text": "Based on carbon-hydrogen bond dissociation energies, which of the following hydrocarbons has the lowest BDE for homolytic cleavage of a C–H bond?",
-    "question_smiles": "CC(C)C1=CC=CC=C1",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -562,8 +562,7 @@ var CH06_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A benzene ring joined to a carbon that carries two methyl groups and one hydrogen."
+    "provenance": "original"
   },
   {
     "question_id": "ch06_q11_nucleophile_definition",
@@ -1511,7 +1510,7 @@ var CH06_QUESTIONS = [
     "topic": "Reaction Intermediates",
     "difficulty_level": "Easy",
     "question_text": "A tertiary carbocation, such as the tert-butyl cation, has what carbon hybridization, molecular geometry, and bond angles at the cationic carbon?",
-    "question_smiles": "CC(C)(C)Br",
+    "question_smiles": "C[C+](C)C",
     "options": [
       {
         "option_id": "A",
@@ -1552,14 +1551,14 @@ var CH06_QUESTIONS = [
     "key_status": "verified",
     "feedback_status": "tailored",
     "provenance": "original",
-    "structure_alt": "A central carbon carrying three methyl groups and one bromine."
+    "structure_alt": "A central carbon carrying a positive charge and bonded to three methyl groups."
   },
   {
     "question_id": "ch06_q32_carbocation_stabilization",
     "topic": "Reaction Intermediates",
     "difficulty_level": "Hard",
     "question_text": "What are the two primary electronic factors that stabilize carbocations, and how do they operate?",
-    "question_smiles": "CC(C)(C)Br",
+    "question_smiles": "C[C+](C)C",
     "options": [
       {
         "option_id": "A",
@@ -1600,7 +1599,7 @@ var CH06_QUESTIONS = [
     "key_status": "verified",
     "feedback_status": "tailored",
     "provenance": "original",
-    "structure_alt": "A carbon bonded to three methyl groups and a bromine atom."
+    "structure_alt": "A central carbon carrying a positive charge and bonded to three methyl groups."
   },
   {
     "question_id": "ch06_q33_carbanion_hybridization",
@@ -1654,7 +1653,7 @@ var CH06_QUESTIONS = [
     "topic": "Reaction Intermediates",
     "difficulty_level": "Medium",
     "question_text": "Which of the following statements about carbon radicals is correct?",
-    "question_smiles": "CC(C)C",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -1694,8 +1693,7 @@ var CH06_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A central carbon bonded to three methyl groups and one hydrogen."
+    "provenance": "original"
   },
   {
     "question_id": "ch06_q36_reaction_coordinate_exothermic",
@@ -1890,7 +1888,7 @@ var CH06_QUESTIONS = [
     "topic": "Reaction Mechanisms",
     "difficulty_level": "Easy",
     "question_text": "Why are peroxides ($R-O-O-R$) frequently used to initiate radical reactions?",
-    "question_smiles": "OO",
+    "question_smiles": "CC(C)(C)OOC(C)(C)C",
     "options": [
       {
         "option_id": "A",
@@ -1931,7 +1929,7 @@ var CH06_QUESTIONS = [
     "key_status": "verified",
     "feedback_status": "tailored",
     "provenance": "original",
-    "structure_alt": "Two oxygen atoms joined by a single bond, each bearing one hydrogen."
+    "structure_alt": "Two tert-butyl groups joined through an oxygen-oxygen single bond, the peroxide di-tert-butyl peroxide."
   },
   {
     "question_id": "ch06_q42_radical_termination",

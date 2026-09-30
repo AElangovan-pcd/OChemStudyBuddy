@@ -737,7 +737,7 @@ var CH09_QUESTIONS = [
     "topic": "Alkyne Acidity & Acetylide Anions",
     "difficulty_level": "Hard",
     "question_text": "What are the major organic products when sodium acetylide is treated with 2-bromo-2-methylpropane (tert-butyl bromide)?",
-    "question_smiles": "C#C",
+    "question_smiles": "CC(C)(C)Br",
     "options": [
       {
         "option_id": "A",
@@ -778,7 +778,7 @@ var CH09_QUESTIONS = [
     "key_status": "verified",
     "feedback_status": "tailored",
     "provenance": "original",
-    "structure_alt": "Acetylene drawn as two triple-bonded carbons each carrying one hydrogen; the reagent is its sodium salt."
+    "structure_alt": "A central carbon carrying three methyl groups and a bromine atom, the substrate."
   },
   {
     "question_id": "ch09_q14_reaction_carbonyl",

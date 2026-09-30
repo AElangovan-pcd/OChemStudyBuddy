@@ -1259,7 +1259,7 @@ var CH14_QUESTIONS = [
     "topic": "Kinetic vs Thermodynamic Control of Reactions",
     "difficulty_level": "Medium",
     "question_text": "Why is trans-1-bromo-2-butene thermodynamically more stable than 3-bromo-1-butene?",
-    "question_smiles": "C=CC=C",
+    "question_smiles": "C/C=C/CBr.CC(Br)C=C",
     "options": [
       {
         "option_id": "A",
@@ -1296,7 +1296,7 @@ var CH14_QUESTIONS = [
     "key_status": "verified",
     "feedback_status": "tailored",
     "provenance": "original",
-    "structure_alt": "1,3-Butadiene drawn as a four-carbon chain with a double bond between the first two carbons and between the last two."
+    "structure_alt": "Two structures side by side: trans-1-bromo-2-butene, a four-carbon chain with an internal trans double bond and bromine on the end carbon, and 3-bromo-1-butene, a four-carbon chain with a terminal double bond and bromine on the third carbon."
   },
   {
     "question_id": "ch14_q29_reaction_coordinate_diagram",

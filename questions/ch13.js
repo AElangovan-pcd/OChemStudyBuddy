@@ -1555,7 +1555,7 @@ var CH13_QUESTIONS = [
     "topic": "13C NMR: Practical Methods",
     "difficulty_level": "Medium",
     "question_text": "When recording a $^{13}\\text{C}$ NMR spectrum in deuterated chloroform ($\\text{CDCl}_3$), a characteristic solvent signal is observed as a triplet (1:1:1 ratio) centered at $\\delta \\approx 77\\text{ ppm}$. Why does this signal appear as a triplet?",
-    "question_smiles": "ClC(Cl)Cl",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -1595,8 +1595,7 @@ var CH13_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A single carbon bearing three chlorine atoms and one hydrogen."
+    "provenance": "original"
   },
   {
     "question_id": "ch13_q38_dept_tert_butanol",

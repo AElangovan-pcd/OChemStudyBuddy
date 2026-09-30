@@ -1113,7 +1113,7 @@ var CH17_QUESTIONS = [
     "key_status": "verified",
     "feedback_status": "tailored",
     "provenance": "original",
-    "structure_alt": "A six-membered ring with a ketone carbonyl; the ring's carbon-carbon double bond is between the two ring carbons adjacent to the carbonyl carbon, conjugated with it."
+    "structure_alt": "A six-membered ring with a ketone carbonyl; the ring carbon-carbon double bond joins the carbon next to the carbonyl to the following ring carbon, conjugated with the C=O."
   },
   {
     "question_id": "ch17_q25_grignard_tertiary",
@@ -1737,7 +1737,7 @@ var CH17_QUESTIONS = [
     "topic": "reactions of alcohols (dehydration to alkenes, oxidation to aldehydes/ketones/carboxylic acids with PCC/DMP/chromic acid, conversion to alkyl halides via SOCl2/PBr3/HX, conversion to tosylates/mesylates)",
     "difficulty_level": "Medium",
     "question_text": "What is the major organic product of the acid-catalyzed dehydration of 2-methylpentan-3-ol using concentrated sulfuric acid and heat?",
-    "question_smiles": "CCCC(O)C(C)C",
+    "question_smiles": "CCC(O)C(C)C",
     "options": [
       {
         "option_id": "A",
@@ -2165,7 +2165,7 @@ var CH17_QUESTIONS = [
     "topic": "chemistry of phenols (preparation, oxidation to quinones, Kolbe-Schmitt reaction, Claisen rearrangement)",
     "difficulty_level": "Hard",
     "question_text": "In the Kolbe-Schmitt reaction, sodium phenoxide is heated under pressure with carbon dioxide, followed by acidic workup. What is the major organic product?",
-    "question_smiles": "Oc1ccccc1",
+    "question_smiles": "[O-]c1ccccc1",
     "options": [
       {
         "option_id": "A",
@@ -2206,7 +2206,7 @@ var CH17_QUESTIONS = [
     "key_status": "verified",
     "feedback_status": "tailored",
     "provenance": "original",
-    "structure_alt": "An aromatic ring carrying a hydroxyl group."
+    "structure_alt": "A benzene ring carrying a negatively charged oxygen, the phenoxide ion."
   },
   {
     "question_id": "ch17_q50_claisen_rearrangement",

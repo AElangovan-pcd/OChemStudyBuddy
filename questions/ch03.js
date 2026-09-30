@@ -244,7 +244,7 @@ var CH03_QUESTIONS = [
     "topic": "Alkyl Groups",
     "difficulty_level": "Medium",
     "question_text": "What is the correct structure of the 'isobutyl' group?",
-    "question_smiles": "CC(C)C",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -284,15 +284,14 @@ var CH03_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A central carbon bonded to three methyl groups, the branched four-carbon alkane."
+    "provenance": "original"
   },
   {
     "question_id": "ch03_q7_alkyl_group_secbutyl",
     "topic": "Alkyl Groups",
     "difficulty_level": "Medium",
     "question_text": "What is the correct structure of the 'sec-butyl' group?",
-    "question_smiles": "CC(C)CC",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -332,14 +331,13 @@ var CH03_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A four-carbon chain with a methyl branch on the second carbon."
+    "provenance": "original"
   },
   {
     "question_id": "ch03_q8_classification_carbons",
     "topic": "Alkyl Groups",
     "difficulty_level": "Medium",
-    "question_text": "In 2,2,3-trimethylpentane, how many primary (1\\(\\circ\\)), secondary (2\\(\\circ\\)), tertiary (3\\(\\circ\\)), and quaternary (4\\(\\circ\\)) carbon atoms are present, respectively?",
+    "question_text": "In 2,2,3-trimethylpentane, how many primary (\\(1^\\circ\\)), secondary (\\(2^\\circ\\)), tertiary (\\(3^\\circ\\)), and quaternary (\\(4^\\circ\\)) carbon atoms are present, respectively?",
     "question_smiles": "CCC(C)C(C)(C)C",
     "options": [
       {
@@ -1913,8 +1911,8 @@ var CH03_QUESTIONS = [
     "question_id": "ch03_q41_isobutyl_secondary_carbon",
     "topic": "Alkyl Groups",
     "difficulty_level": "Medium",
-    "question_text": "Which carbon in the isobutyl group is secondary (2\\(\\circ\\))?",
-    "question_smiles": "CC(C)C",
+    "question_text": "Which carbon in the isobutyl group is secondary (\\(2^\\circ\\))?",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -1954,15 +1952,14 @@ var CH03_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A central carbon bonded to three methyl groups, the branched four-carbon alkane."
+    "provenance": "original"
   },
   {
     "question_id": "ch03_q42_secbutyl_chiral_center",
     "topic": "Alkyl Groups",
     "difficulty_level": "Medium",
     "question_text": "Why does the sec-butyl group introduce a chiral center to a molecule when attached to a symmetric chain, whereas the isobutyl group does not?",
-    "question_smiles": "CC(C)CC.CC(C)C",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -2002,8 +1999,7 @@ var CH03_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "Two separate four-carbon structures shown together: a chain with a methyl branch on the second carbon, and a central carbon bearing three methyl groups."
+    "provenance": "original"
   },
   {
     "question_id": "ch03_q43_properties_solubility",
@@ -2247,7 +2243,7 @@ var CH03_QUESTIONS = [
     "topic": "Alkyl Groups",
     "difficulty_level": "Medium",
     "question_text": "What is the IUPAC systematic name for the 'neopentyl' group?",
-    "question_smiles": "CC(C)(C)C",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -2287,8 +2283,7 @@ var CH03_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A central carbon bonded to four methyl groups."
+    "provenance": "original"
   },
   {
     "question_id": "ch03_q49_conformation_barrier_rotation_cause",

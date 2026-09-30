@@ -1298,7 +1298,7 @@ var CH01_QUESTIONS = [
     "topic": "Formal Charges & Lewis Structures",
     "difficulty_level": "Medium",
     "question_text": "What is the formal charge on the nitrogen atom in nitromethane (CH3NO2)?",
-    "question_smiles": "C[N+](=O)[O-]",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -1338,15 +1338,14 @@ var CH01_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A methyl carbon bonded to a nitrogen, which is double bonded to one oxygen and single bonded to another; the nitrogen is drawn with a positive charge and the singly bonded oxygen with a negative charge."
+    "provenance": "original"
   },
   {
     "question_id": "ch01_q29_formal_charge_nitromethane_O",
     "topic": "Formal Charges & Lewis Structures",
     "difficulty_level": "Medium",
     "question_text": "In the major resonance contributor of nitromethane (CH3NO2), what is the formal charge on the oxygen atom that is single-bonded to nitrogen?",
-    "question_smiles": "C[N+](=O)[O-]",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -1386,8 +1385,7 @@ var CH01_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A methyl carbon bonded to a nitrogen, which is double bonded to one oxygen and single bonded to another; the nitrogen is drawn with a positive charge and the singly bonded oxygen with a negative charge."
+    "provenance": "original"
   },
   {
     "question_id": "ch01_q30_formal_charge_carbocation",
@@ -1586,7 +1584,7 @@ var CH01_QUESTIONS = [
     "topic": "Formal Charges & Lewis Structures",
     "difficulty_level": "Hard",
     "question_text": "What are the formal charges on carbon and oxygen in carbon monoxide (:C#O:)?",
-    "question_smiles": "[C-]#[O+]",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -1626,15 +1624,14 @@ var CH01_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A carbon atom and an oxygen atom joined by a triple bond, each carrying one lone pair; the carbon is drawn with a negative charge and the oxygen with a positive charge."
+    "provenance": "original"
   },
   {
     "question_id": "ch01_q35_formal_charge_boron",
     "topic": "Formal Charges & Lewis Structures",
     "difficulty_level": "Medium",
     "question_text": "What is the formal charge on the boron atom in sodium borohydride (NaBH4)?",
-    "question_smiles": "[BH4-]",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -1674,8 +1671,7 @@ var CH01_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A boron atom bonded to four hydrogen atoms, the whole ion drawn with a negative charge."
+    "provenance": "original"
   },
   {
     "question_id": "ch01_q36_resonance_rule",
@@ -1871,7 +1867,7 @@ var CH01_QUESTIONS = [
     "topic": "Bond Properties",
     "difficulty_level": "Medium",
     "question_text": "Which of the following molecules has a net dipole moment of zero?",
-    "question_smiles": "ClC(Cl)(Cl)Cl",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -1911,8 +1907,7 @@ var CH01_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A central carbon atom bonded to four chlorine atoms."
+    "provenance": "original"
   },
   {
     "question_id": "ch01_q41_carbon_dioxide_dipole",

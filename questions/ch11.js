@@ -1455,7 +1455,7 @@ var CH11_QUESTIONS = [
     "topic": "SN1 Mechanism: Stereochemistry",
     "difficulty_level": "Medium",
     "question_text": "The solvolysis of chiral (S)-3-bromo-3-methylhexane in methanol yields 3-methoxy-3-methylhexane. The product is found to be mostly racemic, but contains a slight excess of the (R)-enantiomer (net inversion). What is the molecular explanation for this partial inversion?",
-    "question_smiles": "CCCC[C@@](C)(Br)CC",
+    "question_smiles": "CCC[C@@](C)(Br)CC",
     "options": [
       {
         "option_id": "A",

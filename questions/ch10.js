@@ -2051,7 +2051,7 @@ var CH10_QUESTIONS = [
     "topic": "Organometallic reagents",
     "difficulty_level": "Easy",
     "question_text": "Which of the following chemical formulas represents a Gilman reagent?",
-    "question_smiles": "C[Cu](C)[Li]",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -2087,8 +2087,7 @@ var CH10_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A copper atom bonded to two methyl groups, with a lithium atom associated with it."
+    "provenance": "original"
   },
   {
     "question_id": "ch10_q49_allylic_chlorination_temp",

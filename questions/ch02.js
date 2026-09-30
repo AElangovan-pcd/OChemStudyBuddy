@@ -337,7 +337,7 @@ var CH02_QUESTIONS = [
     "topic": "Acid Strength and pKa",
     "difficulty_level": "Medium",
     "question_text": "Given the pKa values: ethanol (16), phenol (10), acetic acid (4.75), and hydrochloric acid (-7), which is the strongest base?",
-    "question_smiles": "CCO",
+    "question_smiles": "",
     "options": [
       {
         "option_id": "A",
@@ -377,8 +377,7 @@ var CH02_QUESTIONS = [
     },
     "key_status": "verified",
     "feedback_status": "tailored",
-    "provenance": "original",
-    "structure_alt": "A two-carbon chain ending in a hydroxyl group."
+    "provenance": "original"
   },
   {
     "question_id": "ch02_q9_predict_eq",
@@ -1812,7 +1811,7 @@ var CH02_QUESTIONS = [
     "topic": "Acids and Bases: Lewis Definition",
     "difficulty_level": "Medium",
     "question_text": "In the hydration of an alkene, a carbocation intermediate reacts with water. In this step, what roles do the carbocation and water play?",
-    "question_smiles": "[CH3+]",
+    "question_smiles": "C[CH+]C",
     "options": [
       {
         "option_id": "A",
@@ -1853,7 +1852,7 @@ var CH02_QUESTIONS = [
     "key_status": "verified",
     "feedback_status": "tailored",
     "provenance": "original",
-    "structure_alt": "A carbon atom bonded to three hydrogen atoms and carrying a positive charge."
+    "structure_alt": "A central carbon carrying a positive charge, bonded to two methyl groups and one hydrogen."
   },
   {
     "question_id": "ch02_q40_acid_base_direction_strong_weak",
