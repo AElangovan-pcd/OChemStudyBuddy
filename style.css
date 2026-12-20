@@ -1,6 +1,7 @@
 /* OChemStudyBuddy - Stylesheet
    Author: A. Elangovan, PhD */
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+/* Outfit + JetBrains Mono, self-hosted (Fontsource, SIL OFL 1.1): no request to Google. */
+@import url('vendor/fonts/fonts.css');
 
 :root {
   color-scheme: dark; /* native form controls (select pop-ups, scrollbars) follow the palette */
