@@ -1566,6 +1566,11 @@ header {
   opacity: 0.9;
 }
 
+.footer-privacy {
+  margin-top: 0.6rem;
+  text-align: left;
+}
+
 
 /* ---------- Light mode (instructor, 2026-09-05) ----------
    Toggled from the header switch (#theme-toggle) and persisted per browser as localStorage
