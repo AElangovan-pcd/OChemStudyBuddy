@@ -9,18 +9,19 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%236366f1'/><text x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='700' text-anchor='middle' fill='white'>O</text></svg>">
   
   <!-- FontAwesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
   
   <!-- KaTeX for mathematical expressions and chemical formulas -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <script defer src="vendor/katex/katex.min.js"></script>
+  <script defer src="vendor/katex/contrib/auto-render.min.js"></script>
   
   <!-- SmilesDrawer for 2D structure drawing from SMILES -->
-  <script src="https://unpkg.com/smiles-drawer@2.0.1/dist/smiles-drawer.min.js"></script>
+  <script src="vendor/smiles-drawer/smiles-drawer.min.js"></script>
   
   <!-- Chart.js for spectroscopy, reaction coordinates, and roadmaps -->
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Chart.js pinned at 4.6.3, the version the unversioned CDN URL served on 2026-12-20. -->
+  <script src="vendor/chart.js/chart.umd.min.js"></script>
   
   <!-- Light mode (instructor, 2026-09-05): apply the stored choice before first paint so the page
        never flashes dark; app.js keeps the header switch in step (applyTheme). -->
@@ -228,7 +229,7 @@
         -- This development was assisted by Claude Code CLI and Antigravity CLI
       </p>
       <p class="footer-disclaimer footer-privacy">
-        <strong>Privacy.</strong> This site is open only to students with the class access code. Entering it sets one cookie, which records only that you are a student (or instructor) and when your access expires; it holds no name or ID. To slow down guessing, the server counts access-code attempts by IP address, in memory only, and forgets them after 15 minutes. Your practice statistics, mock-exam history, and theme choice are saved only in your own browser; clearing your browser data erases them. Fonts and some page code load from Google Fonts, jsDelivr, cdnjs, and unpkg, which receive your IP address and browser type. Like any website, the hosting service may keep its own routine connection logs.
+        <strong>Privacy.</strong> This site is open only to students with the class access code. Entering it sets one cookie, which records only that you are a student (or instructor) and when your access expires; it holds no name or ID. To slow down guessing, the server counts access-code attempts by IP address, in memory only, and forgets them after 15 minutes. Your practice statistics, mock-exam history, and theme choice are saved only in your own browser; clearing your browser data erases them. Like any website, the hosting service may keep its own routine connection logs.
       </p>
     </div>
   </footer>
